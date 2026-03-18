@@ -101,7 +101,7 @@ def train_data(input_path, model_dir):
     # -------------------------------
     # Save model
     # -------------------------------
-    model_path = os.path.join(model_dir, "xgboost_churn_model.joblib")
+    model_path = os.path.join(model_dir, "model.joblib")
     joblib.dump({
         "model": best_model,
         "threshold": best_threshold,

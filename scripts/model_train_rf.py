@@ -103,7 +103,7 @@ def train_data(input_path, model_dir):
     evaluate(best_model, X_test, y_test, y_pred_test, "Test Set")
 
     # Save model
-    model_path = os.path.join(model_dir, "random_forest_model.joblib")
+    model_path = os.path.join(model_dir, "model.joblib")
 
     joblib.dump(
         {
